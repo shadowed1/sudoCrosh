@@ -7,7 +7,6 @@
 
 <p align="center">  A ChromeOS installer for enabling sudo in crosh natively. Requires Developer Mode. </p><br> <br> <br>
 
-Please try `shell --isolated` before this tool, and see if `sudo` works in the isolated shell! <br>
 Open Crosh shell (ctrl-alt-t), enter `shell`, copy paste, and run: 
 <br>
 
