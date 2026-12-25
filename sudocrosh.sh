@@ -90,6 +90,13 @@ echo "${RESET}"
 
 read -p "Select an option: [1 / 2 / 3 / 4 / 5 / q] " choice
 
+if [ "$(id -u)" -ne 0 ]; then
+  echo
+  echo "${RED}SudoCrosh must be run as ${BOLD}root${RED}${RESET}" >&2
+  sleep 3
+  exit 0
+fi
+
 case "$choice" in
     1)
 echo "${BLUE}"
